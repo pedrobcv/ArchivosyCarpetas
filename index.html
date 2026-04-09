@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 5: Mi Computadora Ordenada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .bg-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#e2e8f0 1.5px, transparent 1.5px);
+            background-size: 30px 30px;
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            background-color: #3b82f6;
+            color: white;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body class="bg-pattern text-slate-800">
+
+    <!-- Navegación -->
+    <nav class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-blue-100">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-gradient-to-br from-blue-500 to-indigo-600 p-2 rounded-xl text-white shadow-lg shadow-blue-200">
+                    <i class="fas fa-laptop-code text-xl"></i>
+                </div>
+                <span class="font-bold text-2xl tracking-tight text-slate-700">Mini<span class="text-blue-600">Tecno</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold text-slate-600">
+                <a href="#carpetas" class="hover:text-blue-500 transition-colors">Carpetas</a>
+                <a href="#archivos" class="hover:text-blue-500 transition-colors">Archivos</a>
+                <a href="#iconos" class="hover:text-blue-500 transition-colors">Iconos</a>
+                <a href="#acceso" class="hover:text-blue-500 transition-colors">Accesos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-br from-indigo-500 via-blue-500 to-cyan-400 text-white py-20 px-4 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10">
+            <i class="fas fa-code absolute top-10 left-10 text-6xl"></i>
+            <i class="fas fa-file-code absolute bottom-10 right-20 text-8xl"></i>
+            <i class="fas fa-folder absolute top-40 right-40 text-7xl"></i>
+        </div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="bg-white/20 px-4 py-1 rounded-full text-sm font-bold uppercase tracking-widest mb-4 inline-block">Unidad de Informática</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 floating drop-shadow-md">Mi Computadora Ordenada</h1>
+            <p class="text-xl md:text-2xl opacity-90 max-w-2xl mx-auto font-medium">
+                ¡Hola, explorador! Hoy descubriremos cómo guardar nuestros tesoros digitales para encontrarlos siempre.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-16 space-y-32">
+
+        <!-- Sección 1: Carpetas -->
+        <section id="carpetas" class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1 space-y-6">
+                <div class="bg-yellow-50 p-8 rounded-[2rem] border-l-8 border-yellow-400 shadow-sm">
+                    <h2 class="text-3xl font-bold text-yellow-700 mb-4 flex items-center">
+                        <i class="fas fa-folder-open mr-3"></i> Las Carpetas
+                    </h2>
+                    <p class="text-lg text-slate-700 leading-relaxed">
+                        Imagina que tu computadora es una habitación gigante. Si dejas todos tus juguetes en el suelo, ¡no podrás caminar! Las <strong>carpetas</strong> son como estantes o cajas donde clasificas todo.
+                    </p>
+                    <div class="mt-6 space-y-4">
+                        <div class="flex items-start">
+                            <span class="step-number bg-yellow-500">1</span>
+                            <p><strong>Subcarpetas:</strong> Puedes guardar cajas dentro de cajas (como una muñeca rusa) para organizar mejor.</p>
+                        </div>
+                        <div class="flex items-start">
+                            <span class="step-number bg-yellow-500">2</span>
+                            <p><strong>Nombres:</strong> Siempre ponles nombres claros como "Mis Dibujos" o "Tarea de Música".</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative group">
+                    <div class="absolute -inset-4 bg-yellow-400 rounded-full opacity-20 group-hover:opacity-30 blur-2xl transition"></div>
+                    <div class="relative bg-white p-10 rounded-3xl shadow-xl border-2 border-yellow-100 flex flex-col items-center">
+                        <i class="fas fa-folder text-[120px] text-yellow-400"></i>
+                        <div class="mt-4 px-4 py-2 bg-yellow-100 text-yellow-700 font-bold rounded-lg">Nueva Carpeta</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Archivos -->
+        <section id="archivos" class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="flex justify-center">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-blue-400 card-hover text-center">
+                        <i class="fas fa-file-word text-blue-500 text-4xl mb-2"></i>
+                        <p class="font-bold text-sm">Cuento.docx</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-red-400 card-hover text-center">
+                        <i class="fas fa-file-pdf text-red-500 text-4xl mb-2"></i>
+                        <p class="font-bold text-sm">Libro.pdf</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-orange-400 card-hover text-center">
+                        <i class="fas fa-file-image text-orange-500 text-4xl mb-2"></i>
+                        <p class="font-bold text-sm">Foto.jpg</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border-t-4 border-purple-400 card-hover text-center">
+                        <i class="fas fa-file-audio text-purple-500 text-4xl mb-2"></i>
+                        <p class="font-bold text-sm">Cancion.mp3</p>
+                    </div>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <div class="bg-blue-50 p-8 rounded-[2rem] border-l-8 border-blue-400 shadow-sm">
+                    <h2 class="text-3xl font-bold text-blue-700 mb-4 flex items-center">
+                        <i class="fas fa-file-alt mr-3"></i> Los Archivos
+                    </h2>
+                    <p class="text-lg text-slate-700 leading-relaxed">
+                        Los <strong>archivos</strong> son la información real. Es tu dibujo, tu canción favorita o el documento donde escribiste tu nombre.
+                    </p>
+                    <div class="mt-6 p-4 bg-white/50 rounded-xl border border-blue-100">
+                        <h4 class="font-bold text-blue-600 mb-2 underline italic">¡Dato Curioso! Las Extensiones</h4>
+                        <p class="text-sm">Al final del nombre de un archivo siempre hay un punto y unas letras (como <b>.jpg</b>). Eso le dice a la computadora si es una imagen, un video o un texto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Iconos -->
+        <section id="iconos" class="bg-white p-12 rounded-[3rem] shadow-xl border border-slate-100 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-2 h-full bg-indigo-500"></div>
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-slate-800">¿Qué son los Iconos?</h2>
+                <div class="h-1 w-24 bg-indigo-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-xl text-slate-600 mt-6 max-w-2xl mx-auto">
+                    Son <strong>letreros visuales</strong>. No necesitas leer para saber qué hay dentro; el dibujo te lo dice. ¡Es el lenguaje de la computadora!
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center card-hover">
+                    <div class="text-6xl text-blue-600 mb-4"><i class="fas fa-globe"></i></div>
+                    <p class="font-bold">Navegador</p>
+                    <p class="text-xs text-slate-500 mt-1">Para entrar a Internet</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center card-hover">
+                    <div class="text-6xl text-green-500 mb-4"><i class="fas fa-trash-alt"></i></div>
+                    <p class="font-bold">Papelera</p>
+                    <p class="text-xs text-slate-500 mt-1">Donde va lo borrado</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center card-hover">
+                    <div class="text-6xl text-orange-400 mb-4"><i class="fas fa-images"></i></div>
+                    <p class="font-bold">Galería</p>
+                    <p class="text-xs text-slate-500 mt-1">Tus fotos y dibujos</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center card-hover">
+                    <div class="text-6xl text-indigo-400 mb-4"><i class="fas fa-cog"></i></div>
+                    <p class="font-bold">Ajustes</p>
+                    <p class="text-xs text-slate-500 mt-1">Para cambiar colores</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Acceso Directo -->
+        <section id="acceso" class="bg-gradient-to-br from-orange-400 to-red-500 text-white p-12 rounded-[3rem] shadow-2xl relative overflow-hidden">
+            <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6 flex items-center">
+                        <i class="fas fa-bolt mr-3"></i> El Acceso Directo
+                    </h2>
+                    <p class="text-xl leading-relaxed mb-8">
+                        ¿Tienes un juego guardado muy al fondo de muchas carpetas? ¡Usa un <strong>Acceso Directo</strong>! Es un "clon" del icono original que vive en tu escritorio para abrirlo al instante.
+                    </p>
+                    <div class="bg-black/10 p-6 rounded-2xl border border-white/20">
+                        <h4 class="font-bold mb-4 italic">¿Cómo lo reconozco?</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-orange-200"></i> Tiene una flechita azul pequeña abajo.</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-orange-200"></i> Si lo borras, ¡el archivo original no desaparece!</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-orange-200"></i> Es como un puente que te ahorra caminar.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="bg-white p-10 rounded-3xl shadow-2xl transform -rotate-2 relative">
+                        <div class="relative">
+                            <i class="fas fa-rocket text-[100px] text-slate-800"></i>
+                            <div class="absolute -bottom-2 -left-2 bg-blue-500 rounded-lg p-2 border-4 border-white shadow-lg">
+                                <i class="fas fa-arrow-right text-white text-xl transform -rotate-45"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-800 font-extrabold mt-6 text-xl text-center">Mi Juego Favorito</p>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute -right-20 -bottom-20 opacity-10 text-[250px]">
+                <i class="fas fa-share-square"></i>
+            </div>
+        </section>
+
+        <!-- Resumen Interactivo -->
+        <section class="bg-indigo-50 p-10 rounded-3xl text-center">
+            <h3 class="text-3xl font-bold text-slate-800 mb-8">Repaso Rápido 🧠</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-white rounded-2xl border-2 border-indigo-100">
+                    <p class="text-sm font-bold text-indigo-500 mb-2 uppercase tracking-tighter">¿Cómo crear carpeta?</p>
+                    <p class="text-sm">Click derecho en el escritorio <i class="fas fa-chevron-right text-[10px] mx-1"></i> Nuevo <i class="fas fa-chevron-right text-[10px] mx-1"></i> Carpeta.</p>
+                </div>
+                <div class="p-6 bg-white rounded-2xl border-2 border-indigo-100">
+                    <p class="text-sm font-bold text-indigo-500 mb-2 uppercase tracking-tighter">¿Qué es el icono?</p>
+                    <p class="text-sm">Es el dibujo que representa un programa o un archivo.</p>
+                </div>
+                <div class="p-6 bg-white rounded-2xl border-2 border-indigo-100">
+                    <p class="text-sm font-bold text-indigo-500 mb-2 uppercase tracking-tighter">¿El archivo es...?</p>
+                    <p class="text-sm">Es el contenido real (la información que creas).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Juego Rápido -->
+        <section class="text-center py-10 bg-white rounded-[3rem] border border-slate-100 shadow-sm">
+            <h3 class="text-3xl font-bold mb-8">¡Acepta el Reto! 🚀</h3>
+            <p class="mb-10 text-slate-600">Haz clic en la opción que sirve para <b>ORGANIZAR</b> muchas cosas:</p>
+            <div class="flex flex-wrap justify-center gap-6 px-4">
+                <button onclick="checkAnswer('carpeta')" class="group relative p-8 bg-yellow-400 rounded-3xl shadow-xl hover:scale-110 transition active:scale-95">
+                    <i class="fas fa-folder text-white text-5xl mb-2"></i>
+                    <span class="block font-bold text-white uppercase text-sm">Carpeta</span>
+                </button>
+                <button onclick="checkAnswer('archivo')" class="group relative p-8 bg-blue-500 rounded-3xl shadow-xl hover:scale-110 transition active:scale-95">
+                    <i class="fas fa-file-alt text-white text-5xl mb-2"></i>
+                    <span class="block font-bold text-white uppercase text-sm">Archivo</span>
+                </button>
+                <button onclick="checkAnswer('acceso')" class="group relative p-8 bg-orange-500 rounded-3xl shadow-xl hover:scale-110 transition active:scale-95">
+                    <i class="fas fa-bolt text-white text-5xl mb-2"></i>
+                    <span class="block font-bold text-white uppercase text-sm">Acceso Directo</span>
+                </button>
+            </div>
+            <div id="feedback" class="mt-12 h-12 flex items-center justify-center font-extrabold text-2xl transition-all duration-300"></div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-white py-16 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="mb-8">
+                <i class="fas fa-graduation-cap text-4xl text-blue-400"></i>
+            </div>
+            <p class="text-xl font-bold mb-2 tracking-wide">Clase 5: Estructuras Digitales</p>
+            <p class="opacity-50 text-sm">Diseñado para mentes curiosas y futuros ingenieros.</p>
+            <div class="mt-8 flex justify-center space-x-6 text-yellow-400">
+                <i class="fas fa-star floating"></i>
+                <i class="fas fa-star floating" style="animation-delay: 0.5s"></i>
+                <i class="fas fa-star floating" style="animation-delay: 1s"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function checkAnswer(type) {
+            const feedback = document.getElementById('feedback');
+            feedback.style.transform = "scale(0.8)";
+            feedback.style.opacity = "0";
+            
+            setTimeout(() => {
+                feedback.style.transform = "scale(1.1)";
+                feedback.style.opacity = "1";
+                
+                if (type === 'carpeta') {
+                    feedback.innerHTML = "<span class='text-yellow-500'>🌟 ¡EXCELENTE! La carpeta es nuestra mejor amiga para ordenar.</span>";
+                } else if (type === 'archivo') {
+                    feedback.innerHTML = "<span class='text-blue-500'>📄 El archivo es el objeto, pero ¡la Carpeta es la que organiza!</span>";
+                } else {
+                    feedback.innerHTML = "<span class='text-orange-500'>⚡ ¡Casi! El Acceso Directo es un atajo rápido, no un organizador.</span>";
+                }
+            }, 150);
+            
+            setTimeout(() => {
+                feedback.style.opacity = "0";
+            }, 4000);
+        }
+    </script>
+</body>
+</html>
